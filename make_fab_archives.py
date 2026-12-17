@@ -27,7 +27,7 @@ PLUGIN_ROOT = pathlib.Path(__file__).parent.resolve()
 UPLUGIN_FILE = PLUGIN_ROOT / "Tentacle.uplugin"
 OUTPUT_DIR = PLUGIN_ROOT  # zips are written next to this script
 
-ENGINE_VERSIONS = ["5.5", "5.6", "5.7", "5.8"]
+ENGINE_VERSIONS = ["5.5", "5.6", "5.7", "5.8", "5.9"]
 
 SUPPORTED_PLATFORMS = ["Win64", "Linux"]
 

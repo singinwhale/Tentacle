@@ -14,7 +14,6 @@ FName DI::FTypeId::GetName() const
 		return TEXT("Invalid");
 	case EIdType::UType:
 		return UType->GetFName();
-		break;
 	case EIdType::NativeType:
 		return NativeClassId;
 	}
